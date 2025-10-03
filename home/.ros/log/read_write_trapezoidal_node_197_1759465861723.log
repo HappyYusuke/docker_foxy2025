@@ -1,0 +1,52 @@
+[INFO] [1759465861.731970100] [read_write_node]: Run read write node
+[INFO] [1759466022.187047914] [read_write_node]: 
+Set [ID: 11] [Goal Position: 2048] [Goal Velocity: 50] [Goal Acceleration: 5]
+[INFO] [1759466022.237209160] [read_write_node]: 
+Set [ID: 12] [Goal Position: 2048] [Goal Velocity: 50] [Goal Acceleration: 5]
+[INFO] [1759466022.237339905] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466022.237369351] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466022.237389221] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466023.146711527] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466024.183012441] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466024.183303569] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466024.183442606] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466024.183570418] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466025.183307884] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466025.183452202] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466025.183505657] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466025.183554425] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466026.184729134] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466027.186506147] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466027.186719824] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466027.186807298] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466027.186884191] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466028.188075800] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466028.188282838] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466028.188348333] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466028.188408245] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466029.189563009] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466030.190165263] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466030.190354567] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466030.190418207] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466030.190474993] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466031.191729064] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466031.191934763] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466031.192012304] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466031.192084898] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466032.193512414] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466032.193782082] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466032.193874492] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466032.193955806] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466033.195305376] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466033.195539907] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466033.195639259] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466033.195730529] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466034.197076142] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466034.197435512] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466034.197542982] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466034.197630505] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466035.199330276] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466035.199559095] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466035.199614215] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466035.199664882] [read_write_node]: [TxRxResult] Failed transmit instruction packet!
+[INFO] [1759466035.781101241] [rclcpp]: signal_handler(signal_value=2)

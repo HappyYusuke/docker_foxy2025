@@ -1,0 +1,6 @@
+Invoking command in '/home/kit/colcon_ws/build/dynamixel_sdk': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/kit/colcon_ws/src/Professional_Experiment_2024/DynamixelSDK/dynamixel_sdk -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kit/colcon_ws/install/dynamixel_sdk
+Invoked command in '/home/kit/colcon_ws/build/dynamixel_sdk' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/kit/colcon_ws/src/Professional_Experiment_2024/DynamixelSDK/dynamixel_sdk -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kit/colcon_ws/install/dynamixel_sdk
+Invoking command in '/home/kit/colcon_ws/build/dynamixel_sdk': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/kit/colcon_ws/build/dynamixel_sdk -- -j8 -l8
+Invoked command in '/home/kit/colcon_ws/build/dynamixel_sdk' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/kit/colcon_ws/build/dynamixel_sdk -- -j8 -l8
+Invoking command in '/home/kit/colcon_ws/build/dynamixel_sdk': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/kit/colcon_ws/build/dynamixel_sdk
+Invoked command in '/home/kit/colcon_ws/build/dynamixel_sdk' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/kit/colcon_ws/build/dynamixel_sdk

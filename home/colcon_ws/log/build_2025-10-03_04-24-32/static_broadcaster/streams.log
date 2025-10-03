@@ -1,0 +1,17 @@
+[1.060s] Invoking command in '/home/kit/colcon_ws/build/static_broadcaster': PYTHONPATH=/home/kit/colcon_ws/build/static_broadcaster/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kit/colcon_ws/install/static_broadcaster/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kit/colcon_ws/build/static_broadcaster/build --no-deps symlink_data
+[1.195s] running develop
+[1.257s] running egg_info
+[1.257s] writing static_broadcaster.egg-info/PKG-INFO
+[1.257s] writing dependency_links to static_broadcaster.egg-info/dependency_links.txt
+[1.257s] writing entry points to static_broadcaster.egg-info/entry_points.txt
+[1.257s] writing requirements to static_broadcaster.egg-info/requires.txt
+[1.257s] writing top-level names to static_broadcaster.egg-info/top_level.txt
+[1.278s] reading manifest file 'static_broadcaster.egg-info/SOURCES.txt'
+[1.278s] writing manifest file 'static_broadcaster.egg-info/SOURCES.txt'
+[1.300s] running build_ext
+[1.301s] Creating /home/kit/colcon_ws/install/static_broadcaster/lib/python3.8/site-packages/static-broadcaster.egg-link (link to .)
+[1.302s] Installing broadcaster script to /home/kit/colcon_ws/install/static_broadcaster/lib/static_broadcaster
+[1.302s] 
+[1.302s] Installed /home/kit/colcon_ws/build/static_broadcaster
+[1.302s] running symlink_data
+[1.323s] Invoked command in '/home/kit/colcon_ws/build/static_broadcaster' returned '0': PYTHONPATH=/home/kit/colcon_ws/build/static_broadcaster/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kit/colcon_ws/install/static_broadcaster/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kit/colcon_ws/build/static_broadcaster/build --no-deps symlink_data

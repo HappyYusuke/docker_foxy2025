@@ -1,0 +1,6 @@
+2025-09-26 05:58:33.312 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2025-09-26 05:58:33.474 [info] Started local extension host with pid 187.
+2025-09-26 05:58:33.480 [info] Started initializing default profile extensions in extensions installation folder. file:///home/kit/.vscode/extensions
+2025-09-26 05:58:33.689 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/kit/.vscode/extensions
+2025-09-26 05:58:34.235 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-09-26 05:58:36.329 [info] [perf] Render performance baseline is 13ms

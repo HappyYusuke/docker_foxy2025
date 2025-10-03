@@ -1,0 +1,48 @@
+[INFO] [1759466132.784499966] [read_write_node]: Run read write node
+[INFO] [1759466152.815803537] [read_write_node]: 
+Set [ID: 11] [Goal Position: 2048] [Goal Velocity: 50] [Goal Acceleration: 5]
+[INFO] [1759466152.863935375] [read_write_node]: 
+Set [ID: 12] [Goal Position: 2048] [Goal Velocity: 50] [Goal Acceleration: 5]
+[INFO] [1759466152.911923521] [read_write_node]: 
+Set [ID: 13] [Goal Position: 2048] [Goal Velocity: 50] [Goal Acceleration: 5]
+[INFO] [1759466152.959917021] [read_write_node]: 
+Set [ID: 14] [Goal Position: 2048] [Goal Velocity: 50] [Goal Acceleration: 5]
+[INFO] [1759466153.007914782] [read_write_node]: 
+Set [ID: 15] [Goal Position: 2048] [Goal Velocity: 50] [Goal Acceleration: 5]
+[INFO] [1759466153.807952739] [read_write_node]: 
+Set [ID: 15] [Goal Position: 1479] [Goal Velocity: 100] [Goal Acceleration: 20]
+[INFO] [1759466154.815915061] [read_write_node]: 
+Set [ID: 11] [Goal Position: 2559] [Goal Velocity: 50] [Goal Acceleration: 10]
+[INFO] [1759466154.863941497] [read_write_node]: 
+Set [ID: 12] [Goal Position: 2023] [Goal Velocity: 50] [Goal Acceleration: 10]
+[INFO] [1759466154.911786460] [read_write_node]: 
+Set [ID: 13] [Goal Position: 1964] [Goal Velocity: 50] [Goal Acceleration: 10]
+[INFO] [1759466154.959810251] [read_write_node]: 
+Set [ID: 14] [Goal Position: 3178] [Goal Velocity: 50] [Goal Acceleration: 10]
+[INFO] [1759466155.807765618] [read_write_node]: 
+Set [ID: 11] [Goal Position: 2559] [Goal Velocity: 50] [Goal Acceleration: 10]
+[INFO] [1759466155.855765384] [read_write_node]: 
+Set [ID: 12] [Goal Position: 2032] [Goal Velocity: 50] [Goal Acceleration: 10]
+[INFO] [1759466155.903726704] [read_write_node]: 
+Set [ID: 13] [Goal Position: 2218] [Goal Velocity: 50] [Goal Acceleration: 10]
+[INFO] [1759466155.951730674] [read_write_node]: 
+Set [ID: 14] [Goal Position: 2915] [Goal Velocity: 50] [Goal Acceleration: 10]
+[INFO] [1759466156.815644526] [read_write_node]: 
+Set [ID: 15] [Goal Position: 2048] [Goal Velocity: 100] [Goal Acceleration: 20]
+[INFO] [1759466157.823637245] [read_write_node]: 
+Set [ID: 11] [Goal Position: 1536] [Goal Velocity: 50] [Goal Acceleration: 10]
+[INFO] [1759466157.871665113] [read_write_node]: 
+Set [ID: 12] [Goal Position: 2023] [Goal Velocity: 50] [Goal Acceleration: 10]
+[INFO] [1759466157.919643924] [read_write_node]: 
+Set [ID: 13] [Goal Position: 1964] [Goal Velocity: 50] [Goal Acceleration: 10]
+[INFO] [1759466157.967544294] [read_write_node]: 
+Set [ID: 14] [Goal Position: 3178] [Goal Velocity: 50] [Goal Acceleration: 10]
+[INFO] [1759466158.815584187] [read_write_node]: 
+Set [ID: 11] [Goal Position: 1536] [Goal Velocity: 50] [Goal Acceleration: 10]
+[INFO] [1759466158.863663851] [read_write_node]: 
+Set [ID: 12] [Goal Position: 2032] [Goal Velocity: 50] [Goal Acceleration: 10]
+[INFO] [1759466158.911628383] [read_write_node]: 
+Set [ID: 13] [Goal Position: 2218] [Goal Velocity: 50] [Goal Acceleration: 10]
+[INFO] [1759466158.959602774] [read_write_node]: 
+Set [ID: 14] [Goal Position: 2915] [Goal Velocity: 50] [Goal Acceleration: 10]
+[INFO] [1759466159.270322964] [rclcpp]: signal_handler(signal_value=2)

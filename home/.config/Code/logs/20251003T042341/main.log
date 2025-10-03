@@ -1,0 +1,7 @@
+2025-10-03 04:23:41.675 [info] update#setState idle
+2025-10-03 04:23:42.779 [error] #1: https://update.code.visualstudio.com/api/update/linux-x64/stable/e3a5acfb517a443235981655413d566533107e92 - error undefined net::ERR_INTERNET_DISCONNECTED
+2025-10-03 04:23:42.780 [error] update#isLatestVersion(): failed to check for updates
+2025-10-03 04:23:42.780 [error] Error: net::ERR_INTERNET_DISCONNECTED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123921)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+2025-10-03 04:23:43.984 [info] Extension host with pid 170 exited with code: 0, signal: unknown.

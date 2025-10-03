@@ -1,0 +1,6 @@
+Invoking command in '/home/kit/colcon_ws/build/ros2_aruco_interfaces': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/kit/colcon_ws/src/Professional_Experiment_2024/ros2_aruco/ros2_aruco_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kit/colcon_ws/install/ros2_aruco_interfaces
+Invoked command in '/home/kit/colcon_ws/build/ros2_aruco_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/kit/colcon_ws/src/Professional_Experiment_2024/ros2_aruco/ros2_aruco_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kit/colcon_ws/install/ros2_aruco_interfaces
+Invoking command in '/home/kit/colcon_ws/build/ros2_aruco_interfaces': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/kit/colcon_ws/build/ros2_aruco_interfaces -- -j8 -l8
+Invoked command in '/home/kit/colcon_ws/build/ros2_aruco_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/kit/colcon_ws/build/ros2_aruco_interfaces -- -j8 -l8
+Invoking command in '/home/kit/colcon_ws/build/ros2_aruco_interfaces': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/kit/colcon_ws/build/ros2_aruco_interfaces
+Invoked command in '/home/kit/colcon_ws/build/ros2_aruco_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/kit/colcon_ws/build/ros2_aruco_interfaces
